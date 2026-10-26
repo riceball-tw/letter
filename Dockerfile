@@ -1,4 +1,4 @@
-FROM node:lts AS build
+FROM node:24 AS build
 WORKDIR /app
 
 # Enable corepack, make pnpm avalibale

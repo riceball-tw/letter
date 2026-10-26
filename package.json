@@ -13,9 +13,9 @@
     "lint": "eslint src"
   },
   "dependencies": {
-    "@astrojs/mdx": "^7.0.3",
+    "@astrojs/mdx": "^8.1.1",
     "@tailwindcss/vite": "^4.0.14",
-    "astro": "^7.1.1",
+    "astro": "^7.4.2",
     "astro-icon": "^1.1.1",
     "astro-seo": "^0.7.2",
     "isomorphic-dompurify": "^3.8.0",
@@ -23,7 +23,7 @@
     "tailwindcss-fluid-type": "3.0.0--.beta.2"
   },
   "devDependencies": {
-    "@astrojs/check": "^0.9.9",
+    "@astrojs/check": "^0.9.12",
     "@iconify-json/material-symbols": "^1.2.8",
     "@iconify-json/mdi": "^1.2.3",
     "@iconify-json/simple-icons": "^1.1.113",
@@ -50,6 +50,6 @@
   },
   "packageManager": "pnpm@10.6.2+sha512.47870716bea1572b53df34ad8647b42962bc790ce2bf4562ba0f643237d7302a3d6a8ecef9e4bdfc01d23af1969aa90485d4cebb0b9638fa5ef1daef656f6c1b",
   "engines": {
-    "node": ">=22.12.0"
+    "node": ">=24.0.0"
   }
 }
